@@ -1,5 +1,10 @@
 # Aster Transports
 
+> [!IMPORTANT]
+> This legacy repository is archived. Its history and maintained implementation
+> were consolidated into [AsterCtrl/AsterCtrl](https://github.com/AsterCtrl/AsterCtrl).
+> Do not use this repository for new development.
+
 Transport backends for the framework Channel and internal RPC primitives.
 
 The first production backend is the compact, deployment-compiled classic CAN
